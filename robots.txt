@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /stall/
+Disallow: /pack/
+
+Sitemap: https://sangupoo.com/sitemap.xml
